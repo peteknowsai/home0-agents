@@ -1,0 +1,28 @@
+{
+  "name": "@home0/agents",
+  "version": "1.0.0",
+  "description": "AI-powered analysis agents for Home0 real estate platform",
+  "type": "module",
+  "scripts": {
+    "validate": "bun run validate.ts",
+    "list": "bun run list-agents.ts",
+    "test": "bun test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/home0-agents.git"
+  },
+  "keywords": [
+    "real-estate",
+    "ai",
+    "agents",
+    "analysis",
+    "claude"
+  ],
+  "author": "Home0",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "gray-matter": "^4.0.3"
+  }
+}
